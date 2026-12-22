@@ -1,5 +1,6 @@
-# Video_spider
-目前支持15个平台视频去水印下载，欢迎各位Star，提交issues前请先查看[支持的链接](https://github.com/5ime/video_spider#%E9%93%BE%E6%8E%A5%E6%A0%BC%E5%BC%8F)
+![video_spider](https://socialify.git.ci/5ime/video_spider/image?description=1&descriptionEditable=%E6%94%AF%E6%8C%8123%E4%B8%AA%E7%9F%AD%E8%A7%86%E9%A2%91%E5%B9%B3%E5%8F%B0%E5%8E%BB%E6%B0%B4%E5%8D%B0%E4%B8%8B%E8%BD%BD&font=Inter&forks=1&language=1&owner=1&pattern=Circuit%20Board&stargazers=1&theme=Light)
+
+目前支持23个平台视频去水印下载，欢迎各位Star，**提交issues时请附带视频链接**。
 
 ## 支持平台
 
@@ -7,13 +8,17 @@
 |  ----  | ----  | ----  | ---- |----|----|----|----|----|----|
 | 皮皮虾 | ✔ | 抖音短视频 | ✔ | 火山短视频 | ✔| 皮皮搞笑 | ✔ | 全民K歌 | ✔ |
 | 微视短视频 | ✔ | 微博 | ✔ | 最右 | ✔| vuevlog | ✔ |小咖秀| ✔|
-| 轻视频 | ✔ | 快手短视频 | ✔ | 全民小视频 | ✔|陌陌 | ✔ | Before避风 | ✔ | 开眼 | ✔|
+| 轻视频 | ✔ | 快手短视频 | ✔ | 全民小视频 | ✔|陌陌 | ✔ | Before避风 | ✔ |
+| 西瓜视频 | ✔|逗拍|✔|虎牙|✔|6间房|✔|梨视频|✔|
+| 新片场 | ✔|Acfun|✔|美拍|✔|||||
 
 ## 请求示例
 
-支持GET/POST `url`参数必填
+支持GET/POST `url`参数必填，请优先使用 `POST` 请求，`GET` 请求自行 `urlencode` 编码
 
 ## 返回数据
+
+因为平台众多，所以返回的参数不固定，但 `title`, `cover`, `url` 一定会有
 
 | 字段名 | 说明 | 字段名 | 说明 |字段名 | 说明 |字段名 | 说明 |
 |  ----  | ----  | ----  | ---- |---- |---- |----|----|
@@ -29,41 +34,41 @@
 - `demo.html`第`98`行请修改为`你的接口地址`
 - `demo.py`第`7`行请修改为`你的接口地址`
 
+## FAQ
 
-## 链接格式
+**为什么演示网址界面和`demo`文件夹里的不一样**
 
-<details>
-<summary>点我展开</summary>
+因为我用vue重写了(https://github.com/5ime/vue-page)
 
-```text
- 皮皮虾：https://h5.pipix.com/s/JrQ5yNH/
- 抖音：http://v.douyin.com/5w5JwL/
- 火山：https://share.huoshan.com/hotsoon/s/CpNjM1bqNa8/
- 微视：https://h5.weishi.qq.com/weishi/feed/76EaWNkEF1IqtfYVH/
-       https://isee.weishi.qq.com/ws/app-pages/share/index.html?wxplay=1&id=71sGFcjJ51LczPOQB&collectionid=ai-602fb09fbf6f04f1626a4abc&spid=1579870022402553&qua=v1_and_weishi_8.10.0_588_312027000_d&chid=100081003&pkg=&attach=cp_reserves3_1000370721
-微博：https://weibo.com/tv/show/1034:4607135049515082?mid=46456489789
-      https://video.weibo.com/show?fid=1034:4605703432896565
-绿洲：https://m.oasis.weibo.cn/v1/h5/share?sid=4497689997350015&luicode=10001122&lfid=lz_qqfx&bid=4497689997350015
-最右：https://share.izuiyou.com/hybrid/share/post?pid=196279131&zy_to=applink&share_count=1&m=0372f49e6e3c576a56498dc65e626d8f&d=eda64ae931b41c1
-轻视频：https://bbq.bilibili.com/video/?id=1580113023042844866
-快手：https://v.kuaishou.com/9e55Md
-全民小视频：https://quanmin.hao222.com/sv2?source=share-h5&pd=qm_share_mvideo&vid=3092829461307269694&shareTime=1613994266&shareid=2666196829&shared_cuid=0a23aguSHtlqa2uPg8v_ig882i_VPHumgPSR8gOH-8K9LUKgB&shared_uid=AUKgB
-巴塞：http://m.moviebase.cn/?actionkey=video_view&data=378de374fb57416b94345e01318872fe
-避风：https://m.hanyuhl.com/detail/50947038?shareId=638033751
-开眼：https://www.eyepetizer.net/detail.html?vid=209323&utm_campaign=routine&utm_medium=share&utm_source=qq&uid=0&resourceType=video&udid=9923d62e13154466831a2955bd897c9aecdcc083&vc=6030071&vn=6.3.7&size=1080X2034&deviceModel=vivo%20X20A&first_channel=vivo&last_channel=vivo&system_version_code=27
-陌陌：https://m.immomo.com/s/moment/new-share-v2/at8975483503.html?time=1598040846&name=TPhAEIKjUKckxettBzhM0w==&avatar=842F9EFD-711F-6D93-3568-E221FEE485D220200822&isdaren=0&isuploader=0&from=qqfriend
-Vuevlog：https://v.vuevideo.net/share/post/2586974035524877860
-小咖秀：https://mobile.xiaokaxiu.com/video?id=84123438
-皮皮搞笑：http://h5.ippzone.com/pp/post/78266943052
-全民k歌：https://kg3.qq.com/node/user/bb132c338e/song/play-edLkcwAsRj?s=bCyoDlbCUhcjXbkQ&shareuid=&topsource=znxvljkwehoit_rqojkwehfguioqef_fnajkgfb&g_f=
+**网址中包含特殊字符导致GET请求无法传递正确的参数值**
+
+传递的参数中包含`#&=`之类的，可能无法正确传递参数值，建议使用`POST请求`或`urlencode编码`后进行GET请求
+
+**关于有些视频平台解析失败**
+
+有些平台需要cookie，请手动更新cookie，如果还是解析失败，请提交issues
+
+**短视频图集图片去水印**
+
+https://github.com/5ime/images_spider
+
+**抖音X-Bogus校验**
+
+目前使用的 https://github.com/B1gM8c/X-Bogus 提供的服务
+
+你也可以基于我的模板 https://github.com/5ime/Tiktok_Signature 一键部署到 vercel，需要修改的地方如下
+
+```php
+$url = 'https://tiktok.iculture.cc/X-Bogus';
+$data = json_encode(array('url' => 'https://www.douyin.com/aweme/v1/web/aweme/detail/?aweme_id=' . $id[0] . '&aid=1128&version_name=23.5.0&device_platform=android&os_version=2333','userAgent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36'));
+$header = array('Content-Type: application/json');
+$url = json_decode($this->curl($url, $data, $header), true)['param'];
+// 改为
+$url = '你的 vercel 地址';
+$data = json_encode(array('url' => 'https://www.douyin.com/aweme/v1/web/aweme/detail/?aweme_id=' . $id[0] . '&aid=1128&version_name=23.5.0&device_platform=android&os_version=2333','userAgent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36'));
+$header = array('Content-Type: application/json');
+$url = json_decode($this->curl($url, $data, $header), true)['data']['url'];
 ```
-
-</details>
-
-## 更新日志
-
-- 2021/2/21 新增微视 isee前缀域名，新增皮皮搞笑 修复微博匹配失败
-- 2021/2/23 修复全民匹配失败，修复避风匹配失败，新增全民K歌
 
 ## 免责声明
 
